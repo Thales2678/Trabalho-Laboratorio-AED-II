@@ -139,8 +139,8 @@ do{
 
 void menu(){
 	printf("\n\n===========MENU============\n\n");
-	printf("\n1 - Inserir usuário\n");
-	printf("\n2 - Buscar usuario\n");
+	printf("\n1 - Inserir Usuário\n");
+	printf("\n2 - Buscar Usuario\n");
     printf("\n3 - Mostrar Estatísticas\n");
     printf("\n4 - Sair\n");
     printf("\n\n OPÇÃO: ");

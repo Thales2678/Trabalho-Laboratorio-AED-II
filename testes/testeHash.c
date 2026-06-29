@@ -145,13 +145,12 @@ Metricas* inicializarMetricas(){
 }
 
 
-
 void mostrarMetricas(Metricas *m, Hash *h){
 
      printf("\nTamanho da Hash: %d", h->tamanho);
      printf("\nQuantidade de elementos armazenados:%d", h->quantidadeElementos);
      printf("\nQuantidade de consultas realizadas: %d", m->consultas);
-     printf("\nQuantidades de consultas sem resultados a Hash: %d", m->consultasFalhas);    
+     printf("\nQuantidades de consultas sem resultados a Hash: %d", m->consultasFalhas);
      printf("\nTempo Medio de consulta: %f", (m->tempo_encontradas + m->tempo_falha)/ m->consultas);
      printf("\nTempo Medio de consulta sem resultados: %f", m->tempo_falha/m->consultasFalhas);
      printf("\nTempo Medio de consulta Uteis: %f", m->tempo_encontradas/(m->consultas - m->consultasFalhas));

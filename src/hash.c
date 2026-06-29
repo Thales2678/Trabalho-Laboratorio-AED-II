@@ -103,6 +103,6 @@ int buscarHash(Hash *h, char *usuario){ // pecorre a lista encadeada da posiçã
     aux = aux->prox;
   }
   
-  return 0; // ususario nao encontrado
+  return 0; // usuario nao encontrado
 }
  
